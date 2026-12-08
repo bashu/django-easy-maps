@@ -39,12 +39,12 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.3
+    rev: v2.31.4
     hooks:
       - id: pyproject-fmt
 
   - repo: https://github.com/djlint/djLint
-    rev: v1.54.2
+    rev: v1.54.5
     hooks:
       - id: djlint-reformat-django
       - id: djlint-django
